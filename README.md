@@ -9,6 +9,10 @@ Tout est en français : commandes, messages et analyses.
 > 🚀 **Première installation ?** Suivez le **[guide pas à pas avec liste à cocher](INSTALLATION.md)** :
 > il reprend tout dans l'ordre, clic par clic, en 20 à 30 minutes.
 
+> 🎯 **Autre outil de ce dépôt, indépendant d'Ezreal : le [Chasseur 3090](chasseur-3090/).**
+> Un script de navigateur qui surveille Leboncoin et prévient (Discord + ordinateur)
+> dès qu'une RTX 3090 24 Go d'occasion intéressante est publiée.
+
 ---
 
 ## Sommaire

@@ -1,0 +1,14 @@
+{
+  "name": "chasseur-3090",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Script de navigateur (Tampermonkey) qui surveille une recherche Leboncoin et signale les RTX 3090 intéressantes sur Discord.",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/analyse.test.js",
+    "test:navigateur": "node --test tests/navigateur.test.js"
+  }
+}
